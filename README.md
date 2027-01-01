@@ -111,4 +111,4 @@ Release 构建启用 R8 minify 与 resource shrink，并使用 release keystore 
 
 ## License
 
-本项目采用 [GNU General Public License v3.0](LICENSE) 许可证。
+本项目采用 [GNU General Public License v3.0 or later](LICENSE) 许可证（SPDX: GPL-3.0-or-later）。
