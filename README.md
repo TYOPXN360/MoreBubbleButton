@@ -111,4 +111,4 @@ Release 构建启用 R8 minify 与 resource shrink，并使用 release keystore 
 
 ## License
 
-Apache License 2.0
+本项目采用 [GNU General Public License v3.0](LICENSE) 许可证。
